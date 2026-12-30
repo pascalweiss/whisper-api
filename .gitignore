@@ -1,0 +1,33 @@
+# Rust
+/target/
+*.rlib
+*.rmeta
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+
+# Models (large files)
+/models/
+*.bin
+
+# Logs
+*.log
+
+# Runtime
+.server.pid
+.container.id
+run/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
